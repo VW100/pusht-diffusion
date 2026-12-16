@@ -74,6 +74,12 @@ python scripts/plots.py
 python scripts/record_video.py runs/diffusion_seed0/policy.pt results/rollouts.gif
 ```
 
+To skip training, download a [trained policy](https://github.com/VW100/pusht-diffusion/releases/tag/v1.0) and record it:
+
+```
+python scripts/record_video.py diffusion_seed0.pt rollouts.gif
+```
+
 ## Differences from the paper
 
 - **More demonstrations.** This trains on all 206. The authors' [published settings](https://github.com/real-stanford/diffusion_policy/blob/main/diffusion_policy/config/task/pusht_lowdim.yaml) use 90. This is probably why the scores here are higher.
