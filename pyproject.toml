@@ -1,0 +1,15 @@
+[project]
+name = "pusht-diffusion"
+version = "0.1.0"
+description = "Diffusion Policy on Push-T, reproduced from scratch"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "numpy", "gymnasium", "gym-pusht>=0.1.5", "zarr", "numcodecs", "matplotlib", "imageio"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["pusht_diffusion"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
