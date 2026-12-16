@@ -38,7 +38,7 @@ A single step works if it is placed well. It gets the block close to the target,
 
 ## How it works
 
-**Why diffusion.** People solve the same situation in different ways. One pushes the block from the left, another from the right. A network trained to predict the average action aims between the two and fails. A diffusion model learns the whole distribution, so it picks one way and follows it.
+**Why diffusion.** People solve the same situation in different ways. One pushes the block from the left, another from the right. A network trained to predict the average action aims between the two, which may be a move nobody would make. A diffusion model learns the whole distribution, so it picks one way and follows it.
 
 **Acting.** The policy reads the last 2 observations and produces the next 16 actions, starting from random noise and cleaning it up step by step. The robot carries out 8 of them, then plans again. Planning ahead keeps the motion consistent. Replanning corrects mistakes.
 
